@@ -35,7 +35,7 @@ export type Dict = {
       role: string
       company: string
       period: string
-      mode: string
+      mode?: string
       bullets: string[]
     }>
   }
@@ -133,6 +133,12 @@ export const translations: Record<Lang, Dict> = {
       eyebrow: 'Experience',
       headline: 'What I do, in practice.',
       items: [
+        {
+          role: 'Backend Developer / AI Engineer',
+          company: 'Akela Group Machinery',
+          period: 'Nov 2026 — Present',
+          bullets: [],
+        },
         {
           role: 'Freelance Software Engineer',
           company: 'Self-employed',
@@ -241,6 +247,12 @@ export const translations: Record<Lang, Dict> = {
       headline: "Amalda nima qilaman.",
       items: [
         {
+          role: 'Backend Dasturchi / AI Engineer',
+          company: 'Akela Group Machinery',
+          period: 'Noyabr 2026 — hozir',
+          bullets: [],
+        },
+        {
           role: 'Freelance Dasturchi',
           company: "O'z ishi",
           period: '2025 — hozir',
@@ -347,6 +359,12 @@ export const translations: Record<Lang, Dict> = {
       eyebrow: 'Опыт',
       headline: 'Что я делаю на практике.',
       items: [
+        {
+          role: 'Backend-разработчик / AI-инженер',
+          company: 'Akela Group Machinery',
+          period: 'Ноябрь 2026 — настоящее',
+          bullets: [],
+        },
         {
           role: 'Фриланс инженер-программист',
           company: 'Самозанятый',

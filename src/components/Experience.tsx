@@ -28,10 +28,12 @@ const Experience = () => {
                 <span className="w-2 h-2 rounded-full bg-lime" />
                 {item.period}
               </div>
-              <div className="flex items-center gap-2 text-ink-400 text-xs mono uppercase tracking-widest">
-                <Wifi className="w-3.5 h-3.5" />
-                {item.mode}
-              </div>
+              {item.mode && (
+                <div className="flex items-center gap-2 text-ink-400 text-xs mono uppercase tracking-widest">
+                  <Wifi className="w-3.5 h-3.5" />
+                  {item.mode}
+                </div>
+              )}
             </div>
 
             <div className="col-span-12 lg:col-span-9">
@@ -50,17 +52,19 @@ const Experience = () => {
                 </span>
               </div>
 
-              <ul className="mt-6 space-y-3">
-                {item.bullets.map((b) => (
-                  <li
-                    key={b}
-                    className="flex items-start gap-3 text-ink-300 text-sm sm:text-base"
-                  >
-                    <span className="accent-text mono mt-1 leading-none">→</span>
-                    <span className="leading-relaxed">{b}</span>
-                  </li>
-                ))}
-              </ul>
+              {item.bullets.length > 0 && (
+                <ul className="mt-6 space-y-3">
+                  {item.bullets.map((b) => (
+                    <li
+                      key={b}
+                      className="flex items-start gap-3 text-ink-300 text-sm sm:text-base"
+                    >
+                      <span className="accent-text mono mt-1 leading-none">→</span>
+                      <span className="leading-relaxed">{b}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </div>
 
             <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-lime/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
