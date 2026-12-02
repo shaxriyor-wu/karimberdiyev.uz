@@ -142,7 +142,7 @@ export const translations: Record<Lang, Dict> = {
         {
           role: 'Freelance Software Engineer',
           company: 'Self-employed',
-          period: '2025 — Present',
+          period: 'Sep 2025 — Nov 2026',
           mode: 'Remote',
           bullets: [
             'Delivered 5+ client projects end-to-end, from requirements to production.',
@@ -255,7 +255,7 @@ export const translations: Record<Lang, Dict> = {
         {
           role: 'Freelance Dasturchi',
           company: "O'z ishi",
-          period: '2025 — hozir',
+          period: 'Sentabr 2025 — Noyabr 2026',
           mode: 'Masofadan',
           bullets: [
             "5+ mijoz loyihasini boshidan oxirigacha yetkazdim.",
@@ -368,7 +368,7 @@ export const translations: Record<Lang, Dict> = {
         {
           role: 'Фриланс инженер-программист',
           company: 'Самозанятый',
-          period: '2025 — настоящее',
+          period: 'Сентябрь 2025 — Ноябрь 2026',
           mode: 'Удалённо',
           bullets: [
             'Сдал 5+ клиентских проектов от требований до продакшена.',
